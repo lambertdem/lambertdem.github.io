@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently at KAUST 
+I am [currently](https://cemse.kaust.edu.sa/profiles/lambert-de-monte) at KAUST 
 in the Extreme Statistics ([XSTAT](https://xstat.kaust.edu.sa/)) research group led by Prof. Raphaël Huser.
 
 In August 2026, I obtained my PhD degree from the School of Mathematics at [The University of Edinburgh](https://www.ed.ac.uk/), where 
